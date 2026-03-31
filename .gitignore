@@ -1,0 +1,8 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+
+data/MetObjects.csv
+embeddings/*.npy
+embeddings/*.csv

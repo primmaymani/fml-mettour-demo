@@ -1,0 +1,8 @@
+streamlit
+transformers
+sentence-transformers
+torch
+numpy
+pandas
+Pillow
+einops
